@@ -27,7 +27,7 @@
 
 ## Websites and Web Apps
 
-* [RyanMonville.comPortfolio] | Portfolio & Blog - I created a Single Page App to showcase my portfolio and host my blog. The website uses Firebase for user authentication and data storage.
+* [RyanMonville.com](https://github.com/RyanMontville/portfolio) | Portfolio & Blog - I created a Single Page App to showcase my portfolio and host my blog. The website uses Firebase for user authentication and data storage.
 * [GuatemaltaUSA.org](https://github.com/Guatemalta-USA/GuatemaltaUSA) - Website created for Guatemalta USA that runs on TypeScript, Vite, and Firebase
 * [BuzzNote](https://github.com/RyanMontville/buzz-note-v3) - A full stack app I made for MontesOwn.com to record and track the health of the hive throughout the year. The app uses Vanilla TypeScript and Vite for the frontend, a FatFree API, and a MySQL database.
 * [Canvas Stats](https://github.com/CanvasStats/main) - An Angular app that uses Python, PostgreSQL, TypeScript, Vite, and D3.js to create statistics for the annual [Canvas](https://canvas.fediverse.events/) event from over 650,000 rows of raw data
@@ -37,7 +37,7 @@
 * [Days For Girls Inventory App](https://github.com/ryan-montville/days-for-girls-solon) | Solo project - A typescript app created for the Client-side Development class I took in Fall 2025. The app was created for the Days for Girls Solon Ohio team to manage their inventory and provide updates about their current projects and events.
 * [2026 Winter Olympic Database](https://github.com/ryan-montville/winter-olympic-database) | Group project - A PostgreSQL database modeled around the 2026 Winter Olympics for the Database Programming class I took in Spring 2026. The database tracks countries, teams, athletes, coaches sports, events, and medals won.
 * [OpenAlex Data Mining](https://github.com/ryan-montville/comp-406-group-project) | Group project - For the Data Mining class I took in Spring 2026, we were given access to an OpenAlex database and had to use various data mining techniques to produce meaningful observations and patterns. Our main focus was how Artificial Intelligence research spread across the globe between 2010 and 2019.
-* [Music Streaming Database] | Group project - We created a database for a fictional music streaming company for the Database Administration class I took in Fall 2026. The database tracks users, artists, bands, songs, albums, playlists, and user likes.
+* [Music Streaming Database](https://github.com/ryan-montville/COMP-405-Group-Project) | Group project - We created a database for a fictional music streaming company for the Database Administration class I took in Fall 2026. The database tracks users, artists, bands, songs, albums, playlists, and user likes.
 
 ## Other Projects in my portfolio
 
